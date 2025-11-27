@@ -42,8 +42,8 @@ export const CostCalculator = () => {
 		name: "Алексей",
 	});
 
-	const ageDropdownRef = useRef<HTMLDivElement | null>(null);
-	const calendarRef = useRef<HTMLDivElement | null>(null);
+	const ageDropdownRef = useRef<HTMLLabelElement | null>(null);
+	const calendarRef = useRef<HTMLLabelElement | null>(null);
 
 	useEffect(() => {
 		const handleClickOutside = (event: MouseEvent) => {
@@ -75,7 +75,7 @@ export const CostCalculator = () => {
 			addOnOptions.reduce(
 					(acc, option) => ({
 						...acc,
-						[option.id]: Boolean(option.defaultChecked),
+						[option.id]: Boolean("defaultChecked" in option && option.defaultChecked),
 					}),
 					{}
 			)
