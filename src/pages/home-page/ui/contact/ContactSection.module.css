@@ -1,0 +1,418 @@
+.section {
+	margin-top: 200px;
+	margin-bottom: 200px;
+}
+
+.title {
+	font-size: 64px;
+	font-weight: 500;
+	line-height: 55px;
+	letter-spacing: -1.28px;
+	margin-bottom: 32px;
+}
+
+.layout {
+	display: grid;
+	grid-template-columns: 1.15fr 0.85fr;
+	gap: 80px;
+	align-items: start;
+	max-width: 100%;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.tabs {
+	display: inline-flex;
+	background: #f1f1f1;
+	border-radius: 999px;
+	padding: 3px;
+	margin-bottom: 40px;
+}
+
+.tabButton {
+	border: none;
+	background: transparent;
+	padding: 14px 36px;
+	border-radius: 999px;
+	font-size: 18px;
+	font-weight: 500;
+	color: #9b9b9b;
+	cursor: pointer;
+}
+
+.tabButtonActive {
+	background: #121212;
+	color: #fff;
+}
+
+.form {
+	display: grid;
+	grid-template-columns: repeat(2, 1fr);
+	gap: 16px;
+	max-width: 100%;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.field {
+	background: #f4f4f4;
+	border-radius: 20px;
+	padding: 18px 24px;
+	display: flex;
+	flex-direction: column;
+	gap: 10px;
+	grid-column: span 1;
+	max-width: 100%;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.messageField {
+	grid-column: span 2;
+	min-height: 160px;
+	max-width: 100%;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.fieldLabel {
+	font-size: 16px;
+	color: #9a9a9a;
+}
+
+.fieldInput {
+	border: none;
+	background: transparent;
+	font-size: 28px;
+	font-weight: 500;
+	color: #121212;
+	outline: none;
+	font-family: inherit;
+}
+
+.textarea {
+	border: none;
+	background: transparent;
+	font-size: 18px;
+	line-height: 150%;
+	color: #121212;
+	outline: none;
+	resize: none;
+	font-family: inherit;
+	min-height: 100px;
+}
+
+.submitButton {
+	grid-column: span 2;
+	background: #121212;
+	color: #fff;
+	border: none;
+	border-radius: 999px;
+	font-size: 20px;
+	font-weight: 500;
+	padding: 18px 32px;
+	cursor: pointer;
+	margin-top: 8px;
+}
+
+.leftColumn {
+	max-width: 100%;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.rightColumn {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	max-width: 100%;
+	width: 100%;
+	box-sizing: border-box;
+}
+
+.contactsTitle {
+	font-size: 28px;
+	font-weight: 500;
+}
+
+.contactRow {
+	display: flex;
+	justify-content: space-between;
+	gap: 16px;
+}
+
+.contactLabel {
+	font-size: 16px;
+	color: #9a9a9a;
+}
+
+.contactValue {
+	font-size: 22px;
+	font-weight: 500;
+	color: #121212;
+}
+
+.contactBlock {
+	padding-top: 12px;
+	border-top: 1px solid #e4e4e4;
+}
+
+.map {
+	width: 100%;
+	height: 220px;
+	border-radius: 28px;
+	overflow: hidden;
+}
+
+.map iframe {
+	border: none;
+}
+
+.successModal {
+	max-width: 680px;
+	border-radius: 52px;
+	padding: 64px 72px;
+	text-align: center;
+}
+
+.successModalBody {
+	display: flex;
+	flex-direction: column;
+	gap: 24px;
+	align-items: center;
+}
+
+.successTitle {
+	font-size: 56px;
+	font-weight: 500;
+}
+
+.successSubtitle {
+	font-size: 36px;
+}
+
+.successButton {
+	margin-top: 12px;
+	border: none;
+	border-radius: 32px;
+	background: #121212;
+	color: #fff;
+	font-size: 24px;
+	padding: 20px 60px;
+	cursor: pointer;
+}
+
+@media (max-width: 768px) {
+	.section {
+		margin-top: 100px;
+		margin-bottom: 100px;
+	}
+
+	.title {
+		font-size: 40px;
+		margin-bottom: 24px;
+	}
+
+	.layout {
+		grid-template-columns: 1fr;
+		gap: 40px;
+	}
+
+	.tabs {
+		margin-bottom: 24px;
+	}
+
+	.tabButton {
+		padding: 12px 24px;
+		font-size: 14px;
+	}
+
+	.form {
+		grid-template-columns: 1fr;
+		gap: 12px;
+	}
+
+	.field {
+		padding: 14px 16px;
+	}
+
+	.fieldInput {
+		font-size: 20px;
+	}
+
+	.textarea {
+		font-size: 14px;
+	}
+
+	.submitButton {
+		font-size: 16px;
+		padding: 14px 24px;
+	}
+
+	.contactsTitle {
+		font-size: 20px;
+	}
+
+	.contactValue {
+		font-size: 18px;
+	}
+
+	.map {
+		height: 200px;
+	}
+
+	.successModal {
+		max-width: 90%;
+		padding: 48px 32px;
+	}
+
+	.successTitle {
+		font-size: 40px;
+	}
+
+	.successSubtitle {
+		font-size: 28px;
+	}
+}
+
+@media (max-width: 480px) {
+	.section {
+		margin-top: 40px;
+		margin-bottom: 40px;
+		width: 100%;
+		overflow-x: hidden;
+	}
+
+	.wrapper {
+		padding: 0 12px;
+		width: 100%;
+		box-sizing: border-box;
+	}
+
+	.title {
+		font-size: 24px;
+		margin-bottom: 12px;
+		line-height: 28px;
+		width: 100%;
+	}
+
+	.layout {
+		display: flex !important;
+		flex-direction: column;
+		gap: 16px;
+		width: 100%;
+		max-width: 100%;
+		grid-template-columns: unset;
+	}
+
+	.leftColumn {
+		gap: 12px;
+		width: 100%;
+		max-width: 100%;
+	}
+
+	.rightColumn {
+		gap: 16px;
+		width: 100%;
+		max-width: 100%;
+		border-left: none;
+		border-top: 1px solid #e0e0e0;
+		padding-left: 0;
+		padding-top: 16px;
+	}
+
+	.tabs {
+		margin-bottom: 12px;
+		width: 100%;
+	}
+
+	.tabButton {
+		padding: 8px 14px;
+		font-size: 12px;
+	}
+
+	.form {
+		display: flex !important;
+		flex-direction: column;
+		gap: 8px;
+		width: 100%;
+		max-width: 100%;
+		grid-template-columns: unset;
+	}
+
+	.field {
+		padding: 12px 14px;
+		width: 100%;
+		max-width: 100%;
+		grid-column: unset;
+	}
+
+	.messageField {
+		grid-column: unset;
+		width: 100%;
+		max-width: 100%;
+	}
+
+	.fieldLabel {
+		font-size: 12px;
+	}
+
+	.fieldInput {
+		font-size: 18px;
+		width: 100%;
+	}
+
+	.textarea {
+		font-size: 12px;
+		min-height: 80px;
+		width: 100%;
+	}
+
+	.submitButton {
+		font-size: 14px;
+		padding: 12px 20px;
+		margin-top: 4px;
+		width: 100%;
+	}
+
+	.contactsTitle {
+		font-size: 16px;
+	}
+
+	.contactLabel {
+		font-size: 12px;
+	}
+
+	.contactValue {
+		font-size: 14px;
+	}
+
+	.contactBlock {
+		padding-top: 8px;
+	}
+
+	.map {
+		height: 150px;
+		width: 100%;
+	}
+
+	.successModal {
+		max-width: 95%;
+		padding: 32px 20px;
+		border-radius: 40px;
+	}
+
+	.successTitle {
+		font-size: 28px;
+	}
+
+	.successSubtitle {
+		font-size: 20px;
+	}
+
+	.successButton {
+		font-size: 16px;
+		padding: 14px 40px;
+	}
+}
+
